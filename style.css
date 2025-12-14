@@ -1,0 +1,86 @@
+body {
+margin: 0;
+background: #70c5ce;
+overflow: hidden;
+font-family: Arial;
+}
+
+canvas {
+display: none;
+margin: auto;
+background: #70c5ce;
+}
+
+#scoreBox, #highScoreBox, #prevScoreBox {
+display: none;
+position: absolute;
+left: 20px;
+color: white;
+text-shadow: 2px 2px 5px black;
+font-weight: bold;
+}
+
+#scoreBox { top: 20px; font-size: 40px; }
+#highScoreBox { top: 70px; font-size: 22px; }
+#prevScoreBox { top: 100px; font-size: 18px; }
+
+#startMenu {
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.7);
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+#startMenu h1 {
+font-size: 55px;
+}
+
+#startMenu button {
+padding: 14px 35px;
+font-size: 22px;
+margin: 10px;
+border-radius: 10px;
+border: none;
+background: #00c853;
+color: white;
+}
+
+#gameOverScreen {
+display: none;
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.7);
+color: white;
+text-align: center;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+
+#pauseBtn {
+display: none;
+position: fixed;
+top: 20px;
+right: 20px;
+padding: 8px 14px;
+font-size: 16px;
+}
+
+#instaBtn {
+background: #E1306C;
+color: white;
+padding: 10px 25px;
+border-radius: 10px;
+border: none;
+margin-top: 10px;
+}
+
+#gameOverScreen button {
+margin-top: 10px;
+padding: 10px 22px;
+font-size: 16px;
+}
