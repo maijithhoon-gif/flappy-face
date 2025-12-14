@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Flappy Face by Jith</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="startMenu">
+    <h1>Flappy Face by Jith</h1>
+    <button onclick="startGame('pipe')">Pipe Mode</button>
+    <button onclick="startGame('block')">Block Mode</button>
+    <button onclick="startGame('troll')">Surpise Mode</button>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<div id="scoreBox">0</div>
+<div id="highScoreBox"></div>
+<div id="prevScoreBox"></div>
+
+<button id="pauseBtn">⏸️ Pause</button>
+
+<div id="gameOverScreen">
+    <h2>Game Over</h2>
+    <p id="finalScoreText"></p>
+    <button onclick="restartGame()">Restart</button>
+    <button onclick="goToMenu()">Menu</button>
+    <button id="instaBtn">Instagram</button>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="bg.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
